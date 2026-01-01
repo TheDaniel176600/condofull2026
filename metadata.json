@@ -1,0 +1,7 @@
+{
+  "name": "Edifício Amaranthus - Sistema de Gestão Condominial",
+  "description": "Uma plataforma robusta para administração do Edifício Amaranthus com dashboards em tempo real, gestão financeira, controle de moradores e assistência inteligente via Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
